@@ -1,0 +1,14 @@
+{
+  "train": {
+    "rows": 105000,
+    "ordered_id_sha256": "63db92701674ef170f7f14d97624120ccc44e4d142947edb6eaa48ff3513fe93"
+  },
+  "validation": {
+    "rows": 22500,
+    "ordered_id_sha256": "b43d7a3d384d9b19b81a65d6cec9fa4cf59a91c78a472a00fa733fbe4926f7d2"
+  },
+  "test": {
+    "rows": 22500,
+    "ordered_id_sha256": "1f6ac2f34d53a058befc266817b3d8d5e6fe4a6912d64b0a1f91c35cb87eee01"
+  }
+}
