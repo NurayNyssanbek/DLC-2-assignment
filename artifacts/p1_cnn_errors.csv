@@ -1,0 +1,11 @@
+error,URL,Domain,score
+missed_phishing,https://www.pajani.ir,www.pajani.ir,0.0003221873
+missed_phishing,https://www.hirosguide.hu,www.hirosguide.hu,0.00043338805
+missed_phishing,https://www.rccgdrc.ca,www.rccgdrc.ca,0.00058346725
+missed_phishing,https://www.payasosmiami.com,www.payasosmiami.com,0.0006451227
+missed_phishing,https://www.quangtuantn.com,www.quangtuantn.com,0.00064900785
+false_alarm,https://www.mil-1553.com,www.mil-1553.com,0.4427404
+false_alarm,https://www.cns11643.gov.tw,www.cns11643.gov.tw,0.35802066
+false_alarm,https://www.356bank.com,www.356bank.com,0.35672244
+false_alarm,https://www.12x12cardstock.shop,www.12x12cardstock.shop,0.26883656
+false_alarm,https://www.1923mainstreet.com,www.1923mainstreet.com,0.21951464

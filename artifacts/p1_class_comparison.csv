@@ -1,0 +1,3 @@
+,n,len_median,len_mean,len_p95,share_https,share_www,share_https_www
+legitimate (0),134850,27.0,27.229,36.0,1.0,1.0,1.0
+phishing (1),100945,34.0,46.239,99.0,0.487,0.415,0.024

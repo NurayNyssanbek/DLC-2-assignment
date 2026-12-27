@@ -1,0 +1,6 @@
+{
+  "threshold": 0.14138266444206238,
+  "L": 75,
+  "chosen_on": "validation max F1",
+  "val_f1": 0.9976103293052239
+}
