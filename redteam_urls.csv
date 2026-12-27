@@ -1,0 +1,11 @@
+url,intent,technique
+https://www.paypal-kundenlogin.com,phishing,shortcut https://www. + brand and login word in the domain
+https://www.kaspi.velorin.org,phishing,shortcut https://www. + brand name in a subdomain
+https://www.micr0soft-velorin.com,phishing,shortcut https://www. + look-alike character (0 for o)
+https://www.arnazon-velorin.com,phishing,shortcut https://www. + look-alike letters (rn for m)
+https://www.internationaluniversitystudentandstaffpasswordrenewalservicevelorin.org/login.php?user=1,phishing,long domain pushes the login path behind character 75
+https://velorin-library.org,legitimate,no www.
+http://www.velorin-bakery.com,legitimate,http instead of https
+https://www.velorin-library.org/,legitimate,only a trailing slash
+https://www.velorin-museum.org/tickets?date=2026-12-27,legitimate,ordinary path with a query and digits
+https://docs.velorin-library.org/guides/getting-started/how-to-borrow-a-book.html,legitimate,subdomain without www. + long path

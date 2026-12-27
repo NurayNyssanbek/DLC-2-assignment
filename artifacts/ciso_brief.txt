@@ -1,0 +1,4 @@
+Deploy the log detector now. On test data it found 97.6% of the abnormal HDFS blocks and raised about 5 false alarms per 10,000 normal blocks.
+Do not let the URL detector block emails yet. Run it silently next to the current gateway and only log its alerts. On our test data it gives about 4 false alarms per 10,000 emails with a legitimate link. This holds only for links written like the dataset, as https://www.name.com. For ordinary links without www. it flagged 9,999 of 10,000.
+The main weakness is that it judges how a link is written, not where it leads. All five of our phishing links that copied the trusted format passed.
+Next step: retrain it on URLs without the scheme and www., add legitimate links with real paths, and repeat the red-team test before any blocking.
